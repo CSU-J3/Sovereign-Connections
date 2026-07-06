@@ -7,11 +7,16 @@ __pycache__/
 .cache/
 .scratch/
 
-# Working artifacts: handoff docs and decision notes pasted in from Claude.ai
-# sessions. Kept on disk for reference but not committed.
-# (Anchored to root so docs/handoffs/ — the cbt-pattern session log
-# directory — stays committed.)
-/handoffs/
+# Working notes — never repo artifacts. Un-anchored so docs/<dir>/ is caught too.
+docs/handoffs/
+docs/backlog/
+docs/triage/
+docs/reviews/
+docs/references/
+docs/archive/*-instructions*.md
+docs/drafts/schema-proposal-*
+docs/drafts/methodology-page-first-draft.md
+**/*-project-instructions*.md
+
 CLAUDE_CODE_HANDOFF.md
-foreign-sovereign-first-session-handoff.md
 /web/sovereign-connections-closing-housekeeping.md
